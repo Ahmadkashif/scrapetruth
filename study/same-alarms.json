@@ -1,0 +1,31 @@
+{
+ "healthy batches": 213,
+ "trials": 366,
+ "different slips": 123,
+ "found": {
+  "at most 1 false": {
+   "scrapetruth": 307,
+   "without field rules": 262,
+   "unseen formats": 264,
+   "distribution test": 142,
+   "shift in the average": 9,
+   "type and empty check": 46
+  },
+  "at most 4 false": {
+   "scrapetruth": 319,
+   "without field rules": 290,
+   "unseen formats": 268,
+   "distribution test": 149,
+   "shift in the average": 124,
+   "type and empty check": 51
+  },
+  "at most 8 false": {
+   "scrapetruth": 338,
+   "without field rules": 328,
+   "unseen formats": 273,
+   "distribution test": 201,
+   "shift in the average": 147,
+   "type and empty check": 72
+  }
+ }
+}

@@ -1,0 +1,394 @@
+{
+ "sites": 29,
+ "fields": 72,
+ "methods": {
+  "scrapetruth": {
+   "level": 0.2553,
+   "false alarms": 8,
+   "false alarm rate": 0.0376,
+   "varying 100%": {
+    "trials": 366,
+    "found": 331,
+    "rate": 0.904,
+    "range": [
+     0.844,
+     0.963
+    ]
+   },
+   "varying 50%": {
+    "trials": 366,
+    "found": 255,
+    "rate": 0.697,
+    "range": [
+     0.564,
+     0.803
+    ]
+   },
+   "varying 20%": {
+    "trials": 365,
+    "found": 7,
+    "rate": 0.019,
+    "range": [
+     0.0,
+     0.044
+    ]
+   },
+   "fixed 100%": {
+    "trials": 722,
+    "found": 719,
+    "rate": 0.996,
+    "range": [
+     0.987,
+     1.0
+    ]
+   },
+   "fixed 50%": {
+    "trials": 722,
+    "found": 539,
+    "rate": 0.747,
+    "range": [
+     0.642,
+     0.836
+    ]
+   },
+   "fixed 20%": {
+    "trials": 722,
+    "found": 43,
+    "rate": 0.06,
+    "range": [
+     0.007,
+     0.132
+    ]
+   }
+  },
+  "without field rules": {
+   "level": 0.2419,
+   "false alarms": 8,
+   "false alarm rate": 0.0376,
+   "varying 100%": {
+    "trials": 366,
+    "found": 322,
+    "rate": 0.88,
+    "range": [
+     0.81,
+     0.95
+    ]
+   },
+   "varying 50%": {
+    "trials": 366,
+    "found": 220,
+    "rate": 0.601,
+    "range": [
+     0.485,
+     0.709
+    ]
+   },
+   "varying 20%": {
+    "trials": 365,
+    "found": 8,
+    "rate": 0.022,
+    "range": [
+     0.005,
+     0.047
+    ]
+   },
+   "fixed 100%": {
+    "trials": 722,
+    "found": 719,
+    "rate": 0.996,
+    "range": [
+     0.987,
+     1.0
+    ]
+   },
+   "fixed 50%": {
+    "trials": 722,
+    "found": 563,
+    "rate": 0.78,
+    "range": [
+     0.683,
+     0.866
+    ]
+   },
+   "fixed 20%": {
+    "trials": 722,
+    "found": 49,
+    "rate": 0.068,
+    "range": [
+     0.007,
+     0.153
+    ]
+   }
+  },
+  "unseen formats": {
+   "level": 0.6,
+   "false alarms": 1,
+   "false alarm rate": 0.0047,
+   "varying 100%": {
+    "trials": 366,
+    "found": 261,
+    "rate": 0.713,
+    "range": [
+     0.626,
+     0.818
+    ]
+   },
+   "varying 50%": {
+    "trials": 366,
+    "found": 66,
+    "rate": 0.18,
+    "range": [
+     0.107,
+     0.265
+    ]
+   },
+   "varying 20%": {
+    "trials": 365,
+    "found": 4,
+    "rate": 0.011,
+    "range": [
+     0.0,
+     0.029
+    ]
+   },
+   "fixed 100%": {
+    "trials": 722,
+    "found": 569,
+    "rate": 0.788,
+    "range": [
+     0.71,
+     0.863
+    ]
+   },
+   "fixed 50%": {
+    "trials": 722,
+    "found": 102,
+    "rate": 0.141,
+    "range": [
+     0.084,
+     0.21
+    ]
+   },
+   "fixed 20%": {
+    "trials": 722,
+    "found": 14,
+    "rate": 0.019,
+    "range": [
+     0.003,
+     0.044
+    ]
+   }
+  },
+  "distribution test": {
+   "level": 0.7267,
+   "false alarms": 10,
+   "false alarm rate": 0.0469,
+   "varying 100%": {
+    "trials": 366,
+    "found": 218,
+    "rate": 0.596,
+    "range": [
+     0.484,
+     0.724
+    ]
+   },
+   "varying 50%": {
+    "trials": 366,
+    "found": 15,
+    "rate": 0.041,
+    "range": [
+     0.015,
+     0.064
+    ]
+   },
+   "varying 20%": {
+    "trials": 365,
+    "found": 9,
+    "rate": 0.025,
+    "range": [
+     0.005,
+     0.046
+    ]
+   },
+   "fixed 100%": {
+    "trials": 722,
+    "found": 568,
+    "rate": 0.787,
+    "range": [
+     0.723,
+     0.859
+    ]
+   },
+   "fixed 50%": {
+    "trials": 722,
+    "found": 41,
+    "rate": 0.057,
+    "range": [
+     0.003,
+     0.123
+    ]
+   },
+   "fixed 20%": {
+    "trials": 722,
+    "found": 38,
+    "rate": 0.053,
+    "range": [
+     0.003,
+     0.115
+    ]
+   }
+  },
+  "shift in the average": {
+   "level": 1.7537,
+   "false alarms": 9,
+   "false alarm rate": 0.0423,
+   "varying 100%": {
+    "trials": 366,
+    "found": 152,
+    "rate": 0.415,
+    "range": [
+     0.302,
+     0.546
+    ]
+   },
+   "varying 50%": {
+    "trials": 366,
+    "found": 118,
+    "rate": 0.322,
+    "range": [
+     0.216,
+     0.449
+    ]
+   },
+   "varying 20%": {
+    "trials": 365,
+    "found": 77,
+    "rate": 0.211,
+    "range": [
+     0.112,
+     0.344
+    ]
+   },
+   "fixed 100%": {
+    "trials": 722,
+    "found": 242,
+    "rate": 0.335,
+    "range": [
+     0.252,
+     0.429
+    ]
+   },
+   "fixed 50%": {
+    "trials": 722,
+    "found": 139,
+    "rate": 0.193,
+    "range": [
+     0.106,
+     0.305
+    ]
+   },
+   "fixed 20%": {
+    "trials": 722,
+    "found": 83,
+    "rate": 0.115,
+    "range": [
+     0.043,
+     0.221
+    ]
+   }
+  },
+  "type and empty check": {
+   "level": 0.0733,
+   "false alarms": 3,
+   "false alarm rate": 0.0141,
+   "varying 100%": {
+    "trials": 366,
+    "found": 51,
+    "rate": 0.139,
+    "range": [
+     0.075,
+     0.207
+    ]
+   },
+   "varying 50%": {
+    "trials": 366,
+    "found": 40,
+    "rate": 0.109,
+    "range": [
+     0.055,
+     0.162
+    ]
+   },
+   "varying 20%": {
+    "trials": 365,
+    "found": 19,
+    "rate": 0.052,
+    "range": [
+     0.021,
+     0.087
+    ]
+   },
+   "fixed 100%": {
+    "trials": 722,
+    "found": 27,
+    "rate": 0.037,
+    "range": [
+     0.017,
+     0.064
+    ]
+   },
+   "fixed 50%": {
+    "trials": 722,
+    "found": 16,
+    "rate": 0.022,
+    "range": [
+     0.004,
+     0.047
+    ]
+   },
+   "fixed 20%": {
+    "trials": 722,
+    "found": 10,
+    "rate": 0.014,
+    "range": [
+     0.0,
+     0.033
+    ]
+   }
+  }
+ },
+ "healthy batches": 213,
+ "by type": {
+  "money": {
+   "trials": 23,
+   "scrapetruth": 15,
+   "without field rules": 15,
+   "unseen formats": 12,
+   "distribution test": 15,
+   "shift in the average": 15,
+   "type and empty check": 1
+  },
+  "number": {
+   "trials": 3,
+   "scrapetruth": 3,
+   "without field rules": 3,
+   "unseen formats": 2,
+   "distribution test": 3,
+   "shift in the average": 3,
+   "type and empty check": 0
+  },
+  "text": {
+   "trials": 340,
+   "scrapetruth": 313,
+   "without field rules": 304,
+   "unseen formats": 247,
+   "distribution test": 200,
+   "shift in the average": 134,
+   "type and empty check": 50
+  }
+ },
+ "another field also flagged": {
+  "trials": 366,
+  "count": 23
+ }
+}
